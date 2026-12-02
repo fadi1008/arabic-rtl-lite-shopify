@@ -1,0 +1,20 @@
+{%- comment -%}
+  Arabic RTL Lite (MIT). In layout/theme.liquid, just before </head>:
+    {% render 'arabic-rtl-lite' %}
+  Sets the direction and the text basics, for Arabic visitors only.
+{%- endcomment -%}
+{%- assign arabic_rtl_lang = request.locale.iso_code | downcase | split: '-' | first -%}
+{%- if arabic_rtl_lang == 'ar' -%}
+  <script>document.documentElement.setAttribute('dir', 'rtl');</script>
+  <style>
+    /* Letter spacing cuts the joins between Arabic letters. */
+    html[dir='rtl'] body * { letter-spacing: 0 !important; }
+    html[dir='rtl'] :is(h1, h2, h3, h4, h5, h6) { line-height: 1.45; }
+    html[dir='rtl'] .left { text-align: right; }
+    html[dir='rtl'] .right { text-align: left; }
+    html[dir='rtl'] .rte :is(ul, ol) { padding-left: 0; padding-right: 2rem; }
+    html[dir='rtl'] .price-item { unicode-bidi: plaintext; }
+    html[dir='rtl'] :is(input[type='tel'], input[type='email']) { direction: ltr; text-align: right; }
+    html[dir='rtl'] .icon-arrow { transform: scaleX(-1); }
+  </style>
+{%- endif -%}
