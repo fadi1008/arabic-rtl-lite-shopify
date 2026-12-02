@@ -23,6 +23,8 @@ To undo, remove that line.
 ## Full version
 A paid kit covers the parts above, with a guide in English and Arabic: https://fadiwave871.gumroad.com/l/arabic-rtl-kit-shopify-dawn.
 
+Write about Shopify or Arabic e-commerce? Earn 30% on each sale of the full kit: https://fadiwave871.gumroad.com/affiliates
+
 If your theme is Horizon, you probably need neither: it already sets the direction.
 
 ## Licence
