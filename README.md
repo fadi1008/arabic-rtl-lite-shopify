@@ -21,7 +21,7 @@ Drawers, carousels, filters, forms and the cart keep left-to-right spacing. Use 
 To undo, remove that line.
 
 ## Full version
-A paid kit covers the parts above, with a guide in English and Arabic: [LINK TO ADD].
+A paid kit covers the parts above, with a guide in English and Arabic: https://fadiwave871.gumroad.com/l/arabic-rtl-kit-shopify-dawn.
 
 If your theme is Horizon, you probably need neither: it already sets the direction.
 
